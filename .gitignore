@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.DS_Store
+.venv/
+archive/
+data/rawNegotiations/
+data/simulationState/
+data/finalResults/
+submitted/*.pdf
+submitted/*.docx

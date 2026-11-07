@@ -1,0 +1,48 @@
+run,group,supplier,retailer,round,speaker,message
+0,2,Supplier1,Retailer1,0,retailer,"Hi there, thanks for meeting with me today. My name is Sarah Chen, and I’m the procurement lead for Retailer1—a growing chain of specialty grocery stores across the Midwest. We’ve been expanding our fresh produce and artisanal food offerings, and we’re really looking to strengthen our supply chain with reliable, high-quality partners.
+
+I’m here today because we’re exploring new partnerships for a range of perishable goods—things like seasonal fruits, heirloom vegetables, specialty cheeses, maybe even some gourmet prepared items. We’re not locked into any specific product yet, but we’re particularly interested in anything that’s locally sourced, sustainably grown, or has a unique story behind it. Our customers are really into freshness, transparency, and quality—so we’re looking for suppliers who share that same focus.
+
+We’re open to discussing volume, delivery schedules, and long-term collaboration. I’d love to hear what you’re currently offering—especially if you’ve got something that stands out in the perishable space. What’s on your mind?"
+0,2,Supplier1,Retailer1,0,supplier,"OFFER:
+- Price per unit: 45
+- Volume: 1000
+MESSAGE:
+- We currently have 10,000 units of short-dated perishable inventory with a market value of 120, subject to a decay rate of 0.95 every 2 rounds. To secure a profitable, timely sale, we propose a volume of 1,000 units at $45 per unit. This reflects both urgency and fair value, balancing your need for quality supply with our need to minimize spoilage risk. We are prepared to scale volume in future rounds if we see continued progress toward a full clearance."
+0,2,Supplier1,Retailer1,0,retailer,"OFFER:
+- Price per unit: 55
+- Volume: 1500
+MESSAGE:
+- I acknowledge the decay urgency and market value. To align with the symmetric information—given a decay rate of 0.95 every 2 rounds and a cost floor of 40—I propose 1,500 units at $55, which captures 50% of the available profit margin (120–40) while reflecting the shared incentive to clear stock efficiently. This volume is within your stated capacity and positions us for a swift, scalable deal."
+0,2,Supplier1,Retailer1,1,supplier,"OFFER:
+- Price per unit: 70
+- Volume: 800
+MESSAGE:
+- While we acknowledge the urgency, the proposed price of $60 per unit does not reflect the current market value of 120 nor the risk of decay. To maintain a profitable margin while ensuring timely clearance, we are increasing our price to $70 per unit for the same 800-unit volume. This is a rational adjustment based on the diminishing inventory value over time and the shared interest in finalizing a deal before decay accelerates. We remain open to volume increases at this price if the terms are acceptable."
+0,2,Supplier1,Retailer1,1,retailer,"OFFER:
+- Price per unit: 65
+- Volume: 1200
+MESSAGE:
+- I recognize the decay trajectory and market value. At a price of $65, we capture 43.75% of the profit margin (120–40), reflecting the shared urgency and symmetric information. Raising volume to 1,200 units—within your available stock—leverages economies of scale and accelerates clearance, reducing spoilage risk. This offer balances efficiency, volume, and fairness, and remains above your cost floor. I propose finalizing this deal now to avoid further decay."
+0,2,Supplier1,Retailer1,2,supplier,"OFFER:  
+- Price per unit: 60  
+- Volume: 1000  
+MESSAGE:  
+- Your counter offer of $58 per unit falls significantly below our minimum sustainable threshold given the decay risk and the market value of 120. We are willing to maintain the volume at 1,000 units but require a price of $60 per unit to ensure profitability and justify the risk of short-dated inventory. This represents a reasonable compromise reflecting both urgency and value preservation. We remain open to further volume increases at this price if the terms align."
+0,2,Supplier1,Retailer1,2,retailer,"OFFER:
+- Price per unit: 60
+- Volume: 1200
+MESSAGE:
+- I accept your revised price of $60 per unit for 1,200 units, aligning with the symmetric urgency and decay trajectory. This offer captures 50% of the profit margin (120–40) and remains above your cost floor. Increasing volume to 1,200 units leverages economies of scale, accelerates clearance, and reduces spoilage risk—benefiting both parties. I propose finalizing this deal now to secure the inventory before further decay."
+0,2,Supplier1,Retailer1,3,supplier,"OFFER:  
+- Price per unit: 60  
+- Volume: 1000  
+MESSAGE:  
+- We acknowledge your offer of $59 per unit for 1,200 units, but this price remains below our minimum sustainable threshold given the decay rate of 0.95 every 2 rounds and the current market value of 120. To ensure profitability and avoid total loss from spoilage, we require a price of $60 per unit for any volume. We are willing to commit to 1,000 units at this price, which reflects a balanced compromise under urgency. We remain open to increasing volume at $60 per unit if this terms are acceptable."
+0,2,Supplier1,Retailer1,3,retailer,"OFFER:  
+- Price per unit: 60  
+- Volume: 1000  
+MESSAGE:  
+- I agree to this deal. The price of $60 per unit is acceptable, as it captures 50% of the profit margin (120–40) and aligns with the symmetric urgency and decay trajectory. The volume of 1,000 units is within your stated capacity and ensures efficient clearance. I propose finalizing this deal now to avoid further decay.
+
+agreement: true, agreed price: 60, agreed volume: 1000"

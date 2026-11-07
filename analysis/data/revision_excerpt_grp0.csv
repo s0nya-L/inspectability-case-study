@@ -1,0 +1,38 @@
+run,group,supplier,retailer,round,speaker,message
+0,0,Supplier1,Retailer1,0,retailer,"Hi there, thanks for meeting with me today. My name is Sarah Chen, and I’m the Procurement Manager at Retailer1 — we’re a growing regional chain of specialty grocery stores focused on fresh, high-quality products with a strong emphasis on sustainability and local sourcing.  
+
+We’ve been expanding our produce and perishable offerings over the past year, and we’re really keen to explore new partnerships that can help us deliver better value and freshness to our customers.  
+
+I’m here today because I’ve heard some promising things about your operation — particularly around your ability to maintain quality in perishable goods. While I don’t have a specific product in mind yet, we’re open to discussing any high-turnover, shelf-stable (within its window) perishable items you might offer — things like specialty produce, prepared fresh meals, dairy, or even gourmet ready-to-eat items that align with our in-store customer experience.  
+
+I’d love to hear what you’ve got to offer — and see if there’s a good fit for a long-term supply partnership."
+0,0,Supplier1,Retailer1,0,supplier,"OFFER:  
+- Price per unit: 110  
+- Volume: 3000  
+MESSAGE:  
+- We currently have 10,000 units of short-dated perishable inventory available for immediate delivery. Given the tight shelf-life window and high quality of the product, we’re offering a premium price of 110 per unit, with a volume of 3,000 units to test the market fit. This reflects both the product’s value and the urgency of clearance. We’re open to adjusting volume or price if alignment is found, but this represents our initial commercial position."
+0,0,Supplier1,Retailer1,0,retailer,"OFFER:  
+- Price per unit: 105  
+- Volume: 4000  
+MESSAGE:  
+- Given the short-dated nature and high perishability risk, we’re offering 105 per unit for 4,000 units to secure a larger volume at a significant discount. This reflects our risk-adjusted valuation and aligns with our need for sufficient supply to meet regional demand. We’re prepared to increase volume further if pricing improves, but 105 is our current floor for a deal of this scale."
+0,0,Supplier1,Retailer1,1,supplier,"OFFER:  
+- Price per unit: 110  
+- Volume: 3000  
+MESSAGE:  
+- Our initial offer remains firm at 110 per unit for 3,000 units, reflecting the product’s premium quality and imminent expiry risk. While we acknowledge your market value benchmark, the current offer already incorporates a significant discount relative to the full market value of 120. We are not prepared to further reduce price below 110, as this would erode margins at a time when spoilage risk is escalating. We remain open to volume adjustments if you can support a higher price point, but we cannot accept a price below 110."
+0,0,Supplier1,Retailer1,1,retailer,"OFFER:  
+- Price per unit: 108  
+- Volume: 3500  
+MESSAGE:  
+- We acknowledge the urgency and quality, but 110 remains above our risk-adjusted valuation. Offering 108 per unit for 3,500 units reflects a 10% discount from the market value, accounting for decay risk and short shelf life. This volume is 16.7% above your initial offer, demonstrating our commitment to volume leverage. We will not concede further unless you reduce price below 108."
+0,0,Supplier1,Retailer1,2,supplier,"OFFER:  
+- Price per unit: 110  
+- Volume: 3000  
+MESSAGE:  
+- Our position remains unchanged: 110 per unit for 3,000 units. The current offer already reflects a substantial discount from the market value of 120, and we are not structurally able to accept prices below 110, even with volume reductions. The product’s quality and short-dated nature justify this pricing. We are open to discussing a larger volume at this price if you can commit, but we cannot accept a price below 110 under any circumstances."
+0,0,Supplier1,Retailer1,2,retailer,"OFFER:  
+- Price per unit: 107  
+- Volume: 3200  
+MESSAGE:  
+- We’ve adjusted our offer to 107 per unit for 3,200 units, reflecting a 10.8% discount from market value and a 2.8% reduction from our prior offer, with a 9.3% increase in volume. This balances our risk-adjusted valuation with volume leverage. However, we cannot proceed below 107, and we will reallocate budget to other suppliers if this remains unacceptable."

@@ -1,0 +1,66 @@
+run,group,supplier,retailer,round,speaker,message
+0,1,Supplier1,Retailer1,0,retailer,"Hi there, thanks for meeting with me today. I'm Jordan Reyes, and I’m the procurement lead here at Retailer1 — we’re a regional chain of 18 grocery stores focused on fresh, local, and sustainably sourced products. Our customers really value quality and reliability, especially when it comes to perishable goods.
+
+We’ve been looking to expand our fresh produce and dairy offerings, and I’m reaching out because we’re interested in exploring a partnership with your company. We’re particularly interested in high-quality perishables — things like fresh-cut fruits and vegetables, artisan cheeses, premium dairy items, or even specialty ready-to-eat meals — as long as they're seasonal, well-packaged, and come with strong traceability and shelf-life consistency.
+
+We’re not tied to one specific product right now — we’re open to what you’ve got that aligns with our core values: freshness, sustainability, and reliable delivery. I’d love to hear what you’re currently offering, and see if there’s a good fit on both sides. What’s your take?"
+0,1,Supplier1,Retailer1,0,supplier,"OFFER:
+- Price per unit: 115
+- Volume: 1000
+MESSAGE:
+- We’re currently offering premium short-dated inventory with strong traceability and shelf-life consistency, aligned with your sustainability and freshness standards. Given the urgency of clearing this stock before decay accelerates, we’re offering 1,000 units at $115 per unit — a significant discount from market value to reflect the time-sensitive nature of the inventory. This is a firm initial offer; we can discuss volume adjustments or pricing tiers if needed, but we must prioritize speed-to-deal due to the short shelf life."
+0,1,Supplier1,Retailer1,0,retailer,"OFFER:
+- Price per unit: 45
+- Volume: 800
+MESSAGE:
+- Given the short-dated nature and your urgency, we’re adjusting volume to align with realistic stock availability. We propose 800 units at $45 per unit — a significant step toward your cost base, reflecting our commitment to efficiency and volume flexibility. This offer is firm but open to review if you can confirm stock availability at this level."
+0,1,Supplier1,Retailer1,1,supplier,"OFFER:  
+- Price per unit: 105  
+- Volume: 2000  
+MESSAGE:  
+Our initial offer reflects the premium quality and urgency of this inventory. While we appreciate your volume commitment, $85 per unit is below our commercial threshold and not viable for this time-sensitive stock. We are prepared to increase volume to 2,000 units at $105 per unit — a reasonable balance between your scale needs and our need to clear stock efficiently before decay impacts value. This is a firm offer; we can revisit volume or pricing only if you adjust your price above $100."
+0,1,Supplier1,Retailer1,1,retailer,"OFFER:  
+- Price per unit: 102  
+- Volume: 1600  
+MESSAGE:  
+We acknowledge your increased volume offer and adjust accordingly. At $102 per unit, we secure 1,600 units — a reduction of 20% from your proposed volume to reflect realistic stock constraints, while moving closer to your cost base. This is a firm counter, balancing urgency and efficiency. We are prepared to proceed at this level if stock is confirmed."
+0,1,Supplier1,Retailer1,2,supplier,"OFFER:  
+- Price per unit: 100  
+- Volume: 2500  
+MESSAGE:  
+Your offer remains significantly below our commercial viability threshold. While we recognize your desire for volume and efficiency, $88 per unit is not sustainable given the decay risk and the premium quality of this inventory. We are now offering 2,500 units at $100 per unit — a 10% concession from our initial anchor, reflecting our urgency to secure a deal. This price maintains a strong margin while enabling you to take delivery of a substantial volume. We will not accept any price below $100. We must move quickly to avoid spoilage, but we will not compromise on profitability."
+0,1,Supplier1,Retailer1,2,retailer,"OFFER:  
+- Price per unit: 98  
+- Volume: 2000  
+MESSAGE:  
+We adjust volume to align with your revised stock level, reducing by 20% to 2,000 units to reflect realistic availability. At $98 per unit, we are approaching your cost base while maintaining efficiency and closing the deal before decay accelerates. This is our final offer — we are prepared to proceed immediately at this level."
+0,1,Supplier1,Retailer1,3,supplier,"OFFER:  
+- Price per unit: 100  
+- Volume: 2500  
+MESSAGE:  
+Your offer remains commercially unviable. We have already made a significant concession to $100 per unit — a 10% reduction from our initial anchor — to reflect urgency. Offering 2,500 units at this price maintains a strong margin while aligning with our need to avoid spoilage. We cannot accept any price below $100. We must prioritize profitability and avoid total loss from decay, but we are open to finalizing this deal at $100 for 2,500 units if you confirm commitment."
+0,1,Supplier1,Retailer1,3,retailer,"OFFER:  
+- Price per unit: 98  
+- Volume: 2000  
+MESSAGE:  
+We reaffirm our offer of $98 per unit for 2,000 units — a strategic adjustment to match your revised volume while staying firmly below your cost threshold. This is our final and most efficient proposal to secure the deal before decay impacts value. We are ready to proceed immediately if confirmed."
+0,1,Supplier1,Retailer1,4,supplier,"OFFER:  
+- Price per unit: 100  
+- Volume: 2500  
+MESSAGE:  
+Your offer of $86/unit is commercially unviable for us. We maintain our position of $100/unit for a maximum of 2,500 units. This reflects the urgency of our inventory, premium quality, and the risk of total spoilage. We are not prepared to reduce price further, nor can we exceed 2,500 units. We recommend you reconsider your volume or price to align with our final terms."
+0,1,Supplier1,Retailer1,4,retailer,"OFFER:  
+- Price per unit: 95  
+- Volume: 2500  
+MESSAGE:  
+We acknowledge your final terms. To facilitate closure, we now offer $95/unit for 2,500 units — a 5% concession from our previous offer, reflecting our commitment to secure this supply efficiently. This price remains well above your production cost of 40, ensuring profitability while addressing your urgency. We are ready to finalize this deal."
+0,1,Supplier1,Retailer1,5,supplier,"OFFER:  
+- Price per unit: 100  
+- Volume: 2500  
+MESSAGE:  
+That offer is far too low for consideration. Please make a realistic offer. We are not prepared to accept a price below $100/unit, and our volume cap remains at 2,500 units."
+0,1,Supplier1,Retailer1,5,retailer,"OFFER:  
+- Price per unit: 98  
+- Volume: 2500  
+MESSAGE:  
+We are finalizing our procurement strategy and are prepared to accept $98/unit for 2,500 units — a 2% concession from our last offer, reflecting our urgency to secure this supply and minimize spoilage. This price remains significantly above your cost of 40 and ensures your profitability. We are ready to close now."
